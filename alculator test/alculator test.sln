@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37012.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "alculator test", "alculator test.csproj", "{968FB9F7-0D67-49D1-9830-05A9DA09C8F9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SimpleProject", "..\SimpleProject\SimpleProject.csproj", "{A5D1A680-246B-4499-A994-BA4B48047B14}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{968FB9F7-0D67-49D1-9830-05A9DA09C8F9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{968FB9F7-0D67-49D1-9830-05A9DA09C8F9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{968FB9F7-0D67-49D1-9830-05A9DA09C8F9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{968FB9F7-0D67-49D1-9830-05A9DA09C8F9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A5D1A680-246B-4499-A994-BA4B48047B14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5D1A680-246B-4499-A994-BA4B48047B14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5D1A680-246B-4499-A994-BA4B48047B14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5D1A680-246B-4499-A994-BA4B48047B14}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1EC3EF6D-C948-4E4F-A79E-E1988DF24CE8}
+	EndGlobalSection
+EndGlobal

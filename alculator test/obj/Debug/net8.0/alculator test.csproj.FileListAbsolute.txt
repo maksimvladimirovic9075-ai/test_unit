@@ -1,0 +1,34 @@
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\04.09.2026\alculator test\bin\Debug\net8.0\alculator test.deps.json
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\04.09.2026\alculator test\bin\Debug\net8.0\alculator test.dll
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\04.09.2026\alculator test\bin\Debug\net8.0\alculator test.pdb
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\04.09.2026\alculator test\obj\Debug\net8.0\alculator test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\04.09.2026\alculator test\obj\Debug\net8.0\alculator test.AssemblyInfoInputs.cache
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\04.09.2026\alculator test\obj\Debug\net8.0\alculator test.AssemblyInfo.cs
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\04.09.2026\alculator test\obj\Debug\net8.0\alculator test.csproj.CoreCompileInputs.cache
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\04.09.2026\alculator test\obj\Debug\net8.0\alculator test.dll
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\04.09.2026\alculator test\obj\Debug\net8.0\refint\alculator test.dll
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\04.09.2026\alculator test\obj\Debug\net8.0\alculator test.pdb
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\04.09.2026\alculator test\obj\Debug\net8.0\ref\alculator test.dll
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\test_unit\lessons\alculator test\bin\Debug\net8.0\alculator test.deps.json
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\test_unit\lessons\alculator test\bin\Debug\net8.0\alculator test.dll
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\test_unit\lessons\alculator test\bin\Debug\net8.0\alculator test.pdb
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\test_unit\lessons\alculator test\obj\Debug\net8.0\alculator test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\test_unit\lessons\alculator test\obj\Debug\net8.0\alculator test.AssemblyInfoInputs.cache
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\test_unit\lessons\alculator test\obj\Debug\net8.0\alculator test.AssemblyInfo.cs
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\test_unit\lessons\alculator test\obj\Debug\net8.0\alculator test.csproj.CoreCompileInputs.cache
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\test_unit\lessons\alculator test\obj\Debug\net8.0\alculator test.dll
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\test_unit\lessons\alculator test\obj\Debug\net8.0\refint\alculator test.dll
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\test_unit\lessons\alculator test\obj\Debug\net8.0\alculator test.pdb
+C:\Users\podst\OneDrive\Desktop\Колледж 3 курс\Карташов\test_unit\lessons\alculator test\obj\Debug\net8.0\ref\alculator test.dll
+E:\Колледж\3 курс\Карташов\test_unit\lessons\alculator test\bin\Debug\net8.0\alculator test.deps.json
+E:\Колледж\3 курс\Карташов\test_unit\lessons\alculator test\bin\Debug\net8.0\alculator test.dll
+E:\Колледж\3 курс\Карташов\test_unit\lessons\alculator test\bin\Debug\net8.0\alculator test.pdb
+E:\Колледж\3 курс\Карташов\test_unit\lessons\alculator test\obj\Debug\net8.0\alculator test.GeneratedMSBuildEditorConfig.editorconfig
+E:\Колледж\3 курс\Карташов\test_unit\lessons\alculator test\obj\Debug\net8.0\alculator test.AssemblyInfoInputs.cache
+E:\Колледж\3 курс\Карташов\test_unit\lessons\alculator test\obj\Debug\net8.0\alculator test.AssemblyInfo.cs
+E:\Колледж\3 курс\Карташов\test_unit\lessons\alculator test\obj\Debug\net8.0\alculator test.csproj.CoreCompileInputs.cache
+E:\Колледж\3 курс\Карташов\test_unit\lessons\alculator test\obj\Debug\net8.0\alculator test.dll
+E:\Колледж\3 курс\Карташов\test_unit\lessons\alculator test\obj\Debug\net8.0\refint\alculator test.dll
+E:\Колледж\3 курс\Карташов\test_unit\lessons\alculator test\obj\Debug\net8.0\alculator test.pdb
+E:\Колледж\3 курс\Карташов\test_unit\lessons\alculator test\obj\Debug\net8.0\ref\alculator test.dll
+E:\Колледж\3 курс\Карташов\test_unit\lessons\alculator test\obj\Debug\net8.0\alculato.89FEF6A0.Up2Date
